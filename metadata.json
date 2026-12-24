@@ -1,0 +1,6 @@
+{
+  "name": "دار غاناش — متجر واستوديو تصميم الكعك ثلاثي الأبعاد",
+  "description": "متجر إلكتروني فاخر لطلب الكعك الحرفي وتصميم كعكتك الخاصة بثلاثة أبعاد مع اختيار الشكل والطبقات والنكهات والألوان والتزيين.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
